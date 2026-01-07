@@ -1,0 +1,42 @@
+h1{
+    color: darkmagenta;
+    background-color: beige;
+    text-align: center;
+    text-decoration: red dotted underline ;
+    letter-spacing: 10px;
+    font-family: impact;
+    
+}
+
+p{
+    line-height: 1.5;
+}
+
+p2{
+    color: rgb(131, 22, 117);
+    background-color: azure;
+    text-align: end;
+    font-size: 30px;
+}
+
+button{
+    color: darkgreen;
+    background-color: cornsilk;
+}
+
+p3{
+    color: brown;
+}
+
+p4{
+    color: rgb(158, 46, 128);
+}
+
+a{
+   text-decoration:  none;
+}
+
+p5{
+    font-weight: 800;
+    text-decoration: wavy red underline;
+}

@@ -1,0 +1,76 @@
+div {
+    height: 100px;
+    width : 500px;
+    background-color: cornsilk;
+    border-width: 5px;
+    border-color: black;
+    border-style: double;
+    border-left-color: rgb(26, 192, 29);
+    border-radius: 50px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    /* margin-bottom: 30px; */
+    margin: 35px;
+}
+h1{
+    border : 2px solid green;
+    border-left-color: rgb(168, 27, 74);
+    border-top-left-radius: 10px;
+    margin: 0;
+    width: 33.33%;
+}
+
+button{
+    border-radius: 20px;
+    padding : 5px 10px;
+    background-color: yellow;
+}
+h2{
+    display: inline;
+    background-color: palevioletred;
+}
+/* span{
+    display: block;
+    background-color: greenyellow;
+} */
+span{
+    height: 50px;
+    width: 40px;
+    padding: 40px;
+    margin: 40px;
+    background-color: aqua;
+}
+.block{
+  height: 200px;
+  width: 200px;
+  background-color: chartreuse;
+  border: 2px solid black;
+  /* border-radius: 0%; */ 
+  /* yha phle vle div ki porp q apply hori? */
+  display: inline-block;
+  margin: 10px;
+}
+/* #a{
+    display: none;
+} */
+#o{
+    height: 400px;
+    width: 400px;
+    background-color: rgb(51, 179, 136);
+    margin: 30px;
+}
+#i{
+    height: 30px;
+    width: 30px;
+    background-color: rgb(227, 111, 34);
+    margin-left: 10%;
+}
+#m{
+    font-size: 50px;
+    border-radius: 15px;
+    border: 5px solid black;
+    padding-left: 1em;
+    padding-right: 1em;
+}

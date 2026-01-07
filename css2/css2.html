@@ -1,0 +1,93 @@
+<h2>Selectors</h2>
+<b>Universal selector -</b> * selects entire and generally not used <br>
+<b>Element selector -</b> selects all similar type of elements. Can be applied on multiple
+elements seprated by comma, <br>
+<b>ID selector -</b> unique,case sensitive. frmat- #id {} <br>
+<b>Class Selector -</b> Multiple elements ko group karne format .class{} <br>
+<b>Desecndent Selector-</b> div p{} ese hierachy me andr vale ke lie ex. p ke andr ke
+ancho tags ke lie <br>
+<h2>Combinators </h2>
+for grouping multiple selector. <br>
+<b>Sibling combinator + </b> for same level elements. if e1 + e2 then e2
+followed by e1. can skip bich ke in case of multiple heirchy for ex. nav a <br>
+<b>Child Combinators > </b>
+for direct Desecndent only 1 level. <br>
+<b>Attribute Selector</b>
+syntax : input[attr = "value"]{property : value;} <br>
+att present ho (type) ya uski value ho(upr jese). its present in diff format search mdn
+input[type="text"]{ <br>
+  color: white;<br>
+}<br>
+input[type="password"]{ <br>
+  color: whitesmoke;<br>
+}<br>
+input[type] {<br>
+  color: darkred;<br>
+}<br>
+<br>
+<b>Psuedo Class</b> A keyword added to a selector that specifies a special state of slected elements
+<ul>
+  <li>hover</li>
+  <li>active</li> - selected
+  <li>checked</li> - for radio and checkboxes. radio me sibing combinator ke lie input ke niche label pir checked +
+  label. <br>
+  input[type="radio"]:checked + label{ <br>
+    color: red; <br>
+    font-weight: bold; <br>
+}<br>
+  <li>nth-of-type</li> - help to select nth element. ex odd 2n+1 do mdn search
+</ul> <br>
+syntax - element : psuedocode
+
+<hr>
+<b>Pseudo Elements</b>
+- keyword added to a selector that lets
+you style a specifc part of
+selected element(s). do mdn<br>
+<ul>
+  <li>::first-letter</li>
+  <li>::first-line</li>
+  <li>::selection</li> - color of selected area
+</ul>
+
+<hr>
+<b>Cascade in css</b>
+cascade algo job is to select css declarations in orderr to dertermine the correct values
+for css propeties. same elemnents pe lgta hai.
+<b>bad me jo likha h vo apply hoga </b>. do
+css files bhi same index file me include kr skte
+or same selector ke lie jo file bad me ayi usme jo
+property bad me h vo follow hogi <br>
+
+<b>Selector Specificity</b>
+diff selctors hai or same element ki prop change
+kr rhe ho uske lie hai. ex. div ke andr buton h to 1. div>buton 2.button ese same
+button ka color change to final color k kie
+Specificity ek 3 digit number calculate hoga.
+<b>id > class & attribute & pusedo class > element & pesudo element</b>
+3 places are filled with 1 on presence. <br>
+&star; id ki form me change ki hui property
+baad me nhi change hogi <br>
+more selctors is better <br>
+if Specificity same use cascading <br>
+&star; id se bhi jyada priority inline style ki
+hoti hai. but we dont use inline style b/c never change <br>
+<img src="pq1.png" alt="pq1" width="400 px">
+div or p dono element selctor h islie score 2
+<img src="pq2.png" alt="pq2" width="400px">
+<hr>
+<b>!important</b>
+rarely used for propety we never wan to
+ change priority higher than inline style <br>
+ <hr>
+ <b>Inheritance</b>
+ div>p>ul to div to bas set kia tb bhi inhertance se by p or ul ka color div
+ ke samn mil jaiga but agr khud ka color ho to nai inherit krege <br>
+ &star; input boxes and button by default kisi property ko inherit
+ nhi krte h. unke lie alg se likhna padta h inherit kro <br>
+ input,button{
+  background color : inherit;
+ } <br>
+ do inspect on browser and use color pallate 
+ colours,canva,my colorspace. <br>
+ height widht borderr esi kuch prop jo inherit nai hoti

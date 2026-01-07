@@ -1,0 +1,73 @@
+.outer{
+    height: 200px;
+    width: 70px;
+    border : 2px solid black;
+}
+.inner1{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 10px;
+    border-radius: 50%;
+    background-color: red;
+}
+.inner2{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 10px;
+    border-radius: 50%;
+    background-color: yellow;
+}
+.inner3{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 10px;
+    border-radius: 50%;
+    background-color: green;
+}
+/* Remarks - id unique so jab koi chiz ek bar krni ho jese outer div 
+but class for collection jab koi chiz repeat ho jese andr ke 3 div same.
+phir individual color ke lie id do. */
+
+#outer{
+    height: 200px;
+    width: 70px;
+    border : 2px solid black;
+}
+
+.inner{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 10px;
+    border-radius: 50%;
+}
+
+#red{
+    background-color: red;
+}
+
+#yellow{
+    background-color: yellow;
+}
+
+#green{
+    background-color: green;
+}
+#nav{
+    background-color: #0f1111;
+    text-decoration: none;  
+}
+#a{
+    color: #f08804;
+    font-size: 25px;
+}
+a{
+    margin-right: 200px;
+    color: white;
+}
+button{
+    background-color: #f08804;
+}

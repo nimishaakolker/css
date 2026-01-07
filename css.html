@@ -1,0 +1,270 @@
+<h3>CSS - Cascading Style Sheets</h3>
+<ol>
+    <li>Inline Style -</li>
+    <li>Style Tag</li>
+    <li>Style Sheet</li>
+</ol>
+
+<h3>Selectors</h3>
+<ol>
+    <li>universal</li>
+    <li>element</li>
+    <li>id</li>
+    <li>class</li> 
+    <li>desecndent</li>
+</ol>
+
+<h3>Text Properties</h3>
+<ol>
+    <li>text-align</li>
+    <li>font-weight</li>
+    <li>text-decoration</li>
+    <li>line-height</li>
+    <li>letter-spacing</li>
+    <li>font-size</li>
+    <li>font-family</li>
+</ol>
+
+<h3></h3>
+<h3>Combinators</h3>
+<ol>
+    <li>sibling + same level immediately after</li>
+    <li>child > direct desecndent</li>
+    <li>attribute selector</li>
+</ol>
+
+<h3>Pseudo Class</h3>
+<ol>
+    <li>hover</li>
+    <li>active</li>
+    <li>checked</li>
+    <li>nth-of-type</li>
+</ol>
+
+<h3>Pseudo Elements</h3>
+<ol>
+    <li>::first-letter</li>
+    <li>::first-line</li>
+    <li>::selection</li>
+</ol>
+
+<h3>Specitiviyt - id > class,attribute,pseudo class > element,pseudo element</h3> <br>
+use more selectors and if Specitiviyt fails then use cascading (jo baad me aya).Don't use 
+inline as its highest prioriyty. <br>
+&star; input boxes or button dont inherit property by default.
+<h3>Box Model</h3>
+<ol>
+    <li>Heigt</li>
+    <li>Width</li>
+    <li>Border</li>
+    <li>Padding</li>
+    <li>Margin</li>
+</ol>
+
+<h3>Display</h3>
+Span inline elements me height width set nahi hoti margin padding sirf left right me set hoti hai. <br>
+Block me har jahg 4 prop lag jaiegi. <br>
+<ol>
+    <li>Flex</li>
+    <li>Inline-block</li>
+    <li>Inline</li>
+    <li>Block</li>
+</ol>
+<h3>Transition</h3> 
+property name| duration | timing-function| delay  <br>
+<h3>Transform</h3> 
+<ol>
+    <li>rotate</li>
+    <li>scale</li>
+    <li>skew</li>
+    <li>translate</li>
+</ol>
+<br>
+<h3>Flexbox</h3>
+<b>flexbox-direction :</b>
+<ol>
+    <li>row - main axis LR</li> 
+    <li>row-reverse - main axis RL</li>
+    <li>column</li>
+    <li>column-reverse - main axis BT</li>
+</ol>
+order of boxes will also change accn to orientation.
+ex. row vibgyor but row-reverse will be roygbiv
+<br>
+<b>justify-content :</b> - space along main axis
+<ol>
+    <li>flex-start</li>
+    <li>flex-end</li>
+    <li>center</li>
+    <li>space-between</li>
+    <li>space-around</li>
+    <li>space-evenly</li>
+</ol>
+flex-end me box end me jaige but order vibgyor hi hoga
+<br>
+<b>flex-wrap :</b>
+<ol>
+    <li>nowrap</li>
+    <li>wrap - main axis ke along</li> 
+    <li>wrap-reverse  - cross axis ke along</li>
+</ol>
+
+<b>align-items</b> along cross axis
+<ol>
+    <li>flex-start</li>
+    <li>flex-end</li>
+    <li>center</li>
+    <li>baseline - text on same line despite size of box</li> 
+</ol>
+ box dont change order
+<br>
+<b>align-content</b> along cross axis
+<ol>
+    <li>flex-start</li>
+    <li>flex-end</li>
+    <li>center</li>
+    <li>baseline - priority height ko</li> priority height ko
+    <li>space-between</li>
+    <li>space-around</li>
+    <li>space-evenly</li>   
+</ol>
+
+<b>align-self</b> for individual items higher in priority. isme flex wrap hata dete hai
+<ol>
+    <li>flex-start</li>
+    <li>flex-end</li>
+    <li>center</li>
+    <li>baseline</li>
+    <li>space-between</li>
+    <li>space-around</li>
+    <li>space-evenly</li>   
+</ol>
+
+<b>flex sizing</b>
+<ol>
+    <li>flex-basis - initial main size</li>
+    <li>flex-grow</li>
+    <li>max-width</li>
+    <li>min-width</li>
+    <li>shrink</li>
+</ol>
+
+<b>flex shorthand</b>
+flex-grow | flex-shrink | flex-basis <br>
+flex-grow | flex-basis <br>
+flex-basis is not unitless. if khali space ho then grow by default value 1 its unitless <br>
+flex : 2 = grow and 2px = basis. <br>
+
+<b>display flex and uski prop parent par lagana hai</b>
+
+<h3>Grid</h3>
+2D flex box only 1D. only direct child are grid/flex item. its block element display inline grid se inline prop aa jaigi. <br> <br>
+<b>grid model</b>
+<ol>
+    <li>grid line</li>
+    <li>grid cell</li>
+    <li>grid track</li>
+</ol>
+<b>grid template</b>
+<ol>
+    <li>grid-template-rows</li>
+    <li>grid-template-columns</li>
+</ol>
+<b>grid gap</b>
+<ol>
+    <li>row-gap</li>
+    <li>column-gap</li>
+    <li>grid-gap : rowGap columnGap</li>
+</ol>
+<b>grid columns</b>
+<ol>
+    <li>grid-column : start_col / end_col</li>
+    <li>grid-column : start_col / span</li> 
+</ol>
+number 1/span 2 mtlb 1st line ke bad kitte column chiye to 2 and end col ke lie 1/3 +1 line karna hota hia. <br>
+
+<b>grid row</b>
+<ol>
+    <li>grid-row : start_col / end_col</li>
+    <li>grid-row : start_col / span</li> 
+</ol>
+
+<b>grid properties</b>
+<ol> Horizontal
+    <li>justify-items (container)</li>
+    <li>justify-self (item)</li>
+</ol>
+<ol> Vertical
+    <li>align-items (container)</li>
+    <li>align-self (item)</li>
+</ol>
+<ol> 
+    <b> justify + align
+    <li>place_items</li>
+    <li>place_self</li>
+</b>
+</ol>
+<h3>Animations</h3>
+@keyframes myName{ <br>
+    from{} <br>
+    to{} <br>
+} <br>
+jis div ya element par lagana ho usme ye properties likhna hota hai. <br>
+<ol>
+    <li>animation-name</li>
+    <li>animation-duration</li>
+    <li>animation-timing-function</li>
+    <li>animation-delay</li>
+    <li>animation-iteration-count</li>
+    <li>animation-direction</li>
+</ol>
+<ul> animation-direction
+    <li>normal</li>
+    <li>reverse</li>
+    <li>alternate</li>
+    <li>alternate-reverse</li>
+</ul>
+<h3>Media</h3>
+<ol>
+    <li>width</li>
+    <li>min-width</li>
+    <li>max-width</li>
+    <li>(min-width) and (max-width)</li>
+    <li>oreintation : landscape / portrait</li>
+</ol>
+<h3>Z-index</h3>
+not for static pr defalut position. only for relative and absolute or any position
+<ol>
+    <li>defalut - 0 auto</li>
+    <li>1,2,3,... upper level</li>
+    <li>-1,-2,.. lower level</li>
+</ol>
+<h3>Color theory</h3>
+<ol>
+    <li>subtle color combination - monochromatic</li>
+    <li>imactful color combination- complementary (opposite)</li>
+    <li>high contrast combiantion - triadic (equally separated 3 colors)</li>
+    <li>canva color wheel</li>
+</ol>
+
+<h3>Bootstrap</h3>
+<ol> <b>Components</b>
+    <li>Container</li> 
+    <li>Buttton</li>
+    <li>Badges</li>
+    <li>Alert</li>
+    <li>Button-group</li>
+    <li>Navbar</li>
+    <li>Card</li>
+    <li>Grid System</li>
+    <li><b>Form</b>
+        <ul>
+            <li>form controls</li>
+            <li>select</li>
+            <li>checkbox & radio</li>
+            <li>layout</li> 
+            <li>switches</li>
+        </ul>
+    </li>
+
+</ol>

@@ -1,0 +1,46 @@
+#container{
+    height: 500px;
+    width: 80%;
+    background-color: cornsilk;
+    margin: 10px auto;
+    border: 2px wavy black;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    /* flex-wrap: wrap; */
+    align-items: flex-start;
+    align-content: flex-start;
+}
+#red{
+    align-self: flex-start;
+    flex-basis: 50px;
+    flex-grow: 1;
+}
+#org{
+    flex-grow: 2;
+    max-width: 40px;
+    min-width: 30px;
+}
+#container div{
+    height: 100px;
+    width: 80px;
+    color:#000;
+    font-size: 1.5em;
+}
+*{
+    color: white;
+}
+#nav{
+    background-color: #0f1111;
+    text-decoration: none;  
+}
+#a{
+    color: #f08804;
+    font-size: 25px;
+}
+a{
+    margin-right: 200px;
+}
+button{
+    background-color: #f08804;
+}

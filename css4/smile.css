@@ -1,0 +1,37 @@
+#face{
+    height: 200px;
+    width : 200px;
+    background-color: #ffa511;
+    border-radius: 50%;
+}
+#eye1{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+#eye2{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    top: 50px;
+    left: 130px;
+} 
+#lip{
+    height: 30px;
+    width: 100px;
+    /* border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px; */
+    border-radius: 0 0 30px 30px;
+    background-color: brown;
+    /* position: relative; */
+    /* taki page ke accn h0 */
+    position: absolute;
+    top: 130px;
+    left: 50px;
+}

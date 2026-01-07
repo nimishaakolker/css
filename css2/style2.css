@@ -1,0 +1,93 @@
+/* *{
+    background-color: wheat;
+} */
+h1,
+h3{
+    color: #b92b27;
+}
+#signup{
+    background-color: yellow;
+    color: black;
+}
+#login{
+    background-color: brown;
+    color: white;
+}
+.upvote{
+    text-decoration: line-through;
+}
+/* p a{
+    color: purple;
+} */
+.post a{
+    color: purple;
+}
+nav ul li{
+    color: rgb(176, 21, 150);
+}
+nav a{
+    color: crimson;
+}
+p + h3{
+    text-decoration: underline;
+}
+.upvote + button{
+    background-color: cornflowerblue;
+}
+div > input{
+    background-color: green;
+    /* color: red; */
+}
+
+input[type="text"]{
+    color: white;
+}
+input[type="password"]{
+    color: whitesmoke;
+}
+input[type] {
+    color: darkred;
+}
+button:hover {
+    background-color: black;
+    color: white;
+}
+h3:hover {
+    text-decoration: none;
+}
+button:active{
+    background-color: palevioletred;
+}
+p:active{
+    font-weight: bold;
+    color: green;
+}
+input[type="radio"]:checked + label{
+    color: red;
+    font-weight: bold;
+}
+/* nahi hora mdn karna bad me */
+.post :nth-of-type(2n){
+    background-color: black;
+}
+h1::first-letter{
+    color: black;
+}
+p::first-line{
+    color: blueviolet;
+}
+p::selection{
+    color: red;
+}
+h3{
+    color: black !important;
+}
+h3{
+    color: red;
+}
+div{
+    color: rgb(83, 114, 16);
+}
+input{
+    background-color: inherit;
+}
